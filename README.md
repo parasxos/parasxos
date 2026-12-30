@@ -1,15 +1,12 @@
-### Paris Moschovakos
+**I build control systems at CERN.** [quasar](https://quasar-team.github.io/quasar/) generates the OPC UA server. We write the C++ that talks to the hardware.
 
-Paris Moschovakos builds and operates safety-critical distributed control systems at extreme scale — for eleven years the ATLAS experiment at CERN, where he leads detector controls — and is a member of the ISO C++ Standardization Committee (WG21), representing the safety-systems practitioner's voice. His estate is hundreds of servers and thousands of industrial I/O endpoints running hardware safety interlocks around the clock. He is the lead developer of [quasar](https://github.com/quasar-team/quasar), the open-source framework behind 70+ C++ OPC UA server projects, and shipped the first production deployment of C++26 Contracts in a live safety-critical system. He writes and speaks about what extreme-scale operations teach about building systems that actually work.
+I’m also porting the [Rattle compiler](https://github.com/parasxos/rattle-arm64) to Apple Silicon and ARM64 Linux.
 
-I’m working on [Rattle ARM64](https://github.com/parasxos/rattle-arm64) for Apple Silicon and Linux. [What does a call save on two different Macs?](https://parasxos.github.io/rattle-arm64/return.html)
+<p align="center">
+  <a href="https://github.com/parasxos/rattle-arm64/blob/3c8c943711daf6eec8fb1189489a193c22f9a96e/macos/raytracer/README.md?plain=1#L109-L127">
+    <img src="https://raw.githubusercontent.com/parasxos/rattle-arm64/3c8c943711daf6eec8fb1189489a193c22f9a96e/macos/raytracer/town.png" width="480" alt="Rattle’s ray tracer renders a train crossing a bridge to a hillside town.">
+    <br>Why our CPU model slowed the ray tracer
+  </a>
+</p>
 
-**Around here**
-
-- [quasar](https://github.com/quasar-team/quasar) — generates complete C++ OPC UA servers from a single design file (lead developer)
-- [cpp26-adapter](https://github.com/parasxos/cpp26-adapter) — C++26 specialist assistant with compiler-honest verification (author)
-- [apple-mail-mcp](https://github.com/parasxos/apple-mail-mcp) — Apple Mail MCP server for LLM agents (author)
-
-**Elsewhere**
-
-- [linkedin.com/in/parismoschovakos](https://www.linkedin.com/in/parismoschovakos)
+[LinkedIn](https://www.linkedin.com/in/parismoschovakos)
